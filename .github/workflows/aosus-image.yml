@@ -20,7 +20,7 @@ jobs:
           docker run --rm mautrix-discord-builder go test ./...
       - name: Build runtime image
         run: |
-          docker build \
+          docker buildx build --load --provenance=false --sbom=false \
             --label "org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY" \
             --label "org.opencontainers.image.revision=$GITHUB_SHA" \
             --label "org.opencontainers.image.licenses=AGPL-3.0-or-later" \
