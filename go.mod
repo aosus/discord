@@ -9,7 +9,7 @@ require (
 	github.com/gabriel-vasile/mimetype v1.4.17
 	github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510
 	github.com/gorilla/mux v1.8.0
-	github.com/gorilla/websocket v1.5.0
+	github.com/gorilla/websocket v1.5.3
 	github.com/imroc/req/v3 v3.60.0
 	github.com/lib/pq v1.12.3
 	github.com/mattn/go-sqlite3 v1.14.55
